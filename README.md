@@ -41,3 +41,12 @@ Systems Developer (DevOps) at The Co-operators, based in Metro Vancouver, BC, Ca
 <img src="https://streak-stats.demolab.com?user=yansigit&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yansigit/yansigit/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/yansigit/yansigit/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation" />
+</picture>
+
+</div>
