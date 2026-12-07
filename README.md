@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Seongbin%20(Aiden)%20Yoon&fontSize=42&fontAlignY=35&desc=Systems%20Developer%20(DevOps)%20%40%20The%20Co-operators&descSize=16&descAlignY=55" alt="Seongbin (Aiden) Yoon, Systems Developer (DevOps) at The Co-operators" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Seongbin%20(Aiden)%20Yoon&fontSize=42&fontAlignY=35&desc=Systems%20Developer%20(DevOps)&descSize=16&descAlignY=55" alt="Seongbin (Aiden) Yoon, Systems Developer (DevOps)" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&width=600&lines=Production+AI+systems+and+platform+engineering;Building+agent+runtimes+in+Rust+and+TypeScript;DevOps+with+Kubernetes,+Azure+and+AWS)](https://git.io/typing-svg)
 
@@ -13,7 +13,7 @@
 
 ## About me
 
-Systems Developer (DevOps) at The Co-operators, based in Metro Vancouver, BC, Canada. Four years building production AI systems and the platforms they run on.
+Systems Developer (DevOps) based in Metro Vancouver, BC, Canada. Four years building production AI systems and the platforms they run on.
 
 - Azure OpenAI agent-based diagnostic analyzer: multi-turn LLM tool calls with a TypeScript/SvelteKit dashboard, used in production
 - Live log-triage LLM service with hallucination checks and graceful fallbacks, built to cut mean time to resolution
