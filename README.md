@@ -35,8 +35,8 @@ Systems Developer (DevOps) based in Metro Vancouver, BC, Canada. Four years buil
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yansigit&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yansigit&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img height="200" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+<img height="200" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=yansigit&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
 
